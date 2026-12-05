@@ -1,0 +1,20 @@
+{
+  "name": "oslo_db",
+  "package": "oslo.db",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_db — مكتبة oslo_db للغة APL للغة APL",
+  "description": "مكتبة oslo_db للغة APL. كلمات عربية للغة APL تلف حزمة oslo_db.",
+  "entry": "oslo_db_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.db"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_db"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_db"
+}
